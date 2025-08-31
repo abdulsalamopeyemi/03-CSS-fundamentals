@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  border-top: 10px solid rgb(68, 152, 173);
+  color: rgb(68, 68, 68);
+  position: relative;
+}
+.container {
+  width: 800px;
+  margin: 0 auto;
+}
+
+.main-header {
+  /* margin-left: 20px; */
+  padding: 20px 40px;
+  margin-bottom: 60px;
+  background-color: rgb(247, 247, 247);
+}
+
+article {
+  margin-bottom: 60px;
+}
+
+.post-header {
+  margin-bottom: 40px;
+}
+
+p {
+  margin-bottom: 15px;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  color: rgb(16, 152, 173);
+}
+
+h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+
+h2 {
+  position: relative;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+h2::before {
+  content: "TOP";
+  background-color: rgb(255, 231, 14);
+  font-size: 16px;
+  padding: 5px 10px;
+  color: rgb(68, 68, 68);
+  position: absolute;
+  top: -10px;
+  right: -25px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+h1 {
+  font-size: 26px;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+h1::first-letter {
+  margin-left: 5px;
+  font-style: normal; /* Recheck*/
+}
+
+nav {
+  font-size: 18px;
+}
+
+a:link,
+a:visited {
+  text-decoration: none;
+  color: rgb(16, 152, 173);
+  display: inline-block;
+  margin-right: 30px;
+  margin-top: 10px;
+  /* margin-right: 30px; */
+}
+
+a:hover,
+a:active {
+  text-decoration: underline;
+  color: red;
+}
+
+
+.author-img {
+  margin-bottom: 8px;
+}
+
+.post-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+strong {
+  font-weight: bolder;
+  font-size: 20px;
+}
+
+ul,
+ol {
+  margin-left: 50px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+ol li:last-child {
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+ul {
+  list-style-type: none;
+}
+
+li:first-child {
+  font-weight: bold;
+}
+
+/* ul li {
+  font-size: 18px;
+} */
+
+aside {
+  border-top: 5px solid rgb(16, 152, 173);
+  width: 500px;
+  border-bottom: 5px solid rgb(16, 152, 173);
+  background-color: rgb(247, 247, 247);
+  padding: 50px 0px;
+}
+
+ h4 {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 20px;
+}
+
+.like-btn {
+  padding: 20px;
+  color: black;
+  font-weight: normal;
+  font-size: 22px;
+  cursor: pointer;
+  position: absolute;
+  bottom: 50px;
+  right: 50px;
+}
+
+#author {
+  font-size: 18px;
+  font-style: italic;
+}
